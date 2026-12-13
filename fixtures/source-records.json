@@ -1,0 +1,57 @@
+[
+  [
+    "catalog-codex",
+    {
+      "record_id": "book-hush",
+      "siglum": "HSH-9",
+      "folios": 42,
+      "first_leaf": 7,
+      "layout": "dual",
+      "state": "intake"
+    }
+  ],
+  [
+    "submit-scan",
+    {
+      "record_id": "scan-17",
+      "book": "book-hush",
+      "start": 10,
+      "end": 13,
+      "dpi": 450,
+      "state": "usable",
+      "side": "recto"
+    }
+  ],
+  [
+    "mark-voice",
+    {
+      "record_id": "alto-02",
+      "scan": "scan-17",
+      "part": "alto",
+      "first": 10,
+      "last": 12,
+      "confidence": 83
+    }
+  ],
+  [
+    "request-voice-pages",
+    {
+      "record_id": "goal-3",
+      "book": "book-hush",
+      "part": "alto",
+      "start": 9,
+      "stop": 14,
+      "minimum_dpi": 300,
+      "order": "folio"
+    }
+  ],
+  [
+    "file-assembly",
+    {
+      "record_id": "join-4",
+      "goal": "goal-3",
+      "approved_by": "丸页",
+      "gap_budget": 3
+    }
+  ]
+]
